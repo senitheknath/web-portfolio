@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hydrojone — Senior Full-Stack Developer</title>
+  <meta name="description" content="Hydrojone — Senior Full-Stack Developer transforming complex problems into resilient, scalable digital products." />
+
+  <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          colors: {
+            canvas: '#0C0C0C',
+            surface: '#141414',
+            ink: '#F5F5F5',
+            muted: '#9A9A9A',
+            label: '#737373',
+            hairline: '#222222',
+            accent: '#22C55E',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Content Data (Edit all portfolio text, links, and items here) -->
+  <script>
+    const PORTFOLIO_DATA = {
+      brand: {
+        name: 'Hydrojone',
+        watermark: 'hydrojone',
+        role: 'Senior Full-Stack Developer',
+        tagline: 'Transforming complex problems into resilient, scalable solutions',
+        availability: 'OPEN TO WORK',
+        ctaLabel: 'Book a call',
+        ctaHref: 'mailto:hello@hydrojone.dev?subject=Project%20Inquiry',
+        email: 'hello@hydrojone.dev',
+        footerNote: 'Focused on building the future of resilient web systems.',
+        copyright: 'copyright @2026. All rights reserved',
+      },
+      nav: [
+        { label: 'About', href: '#about', icon: 'user' },
+        { label: 'Experiences', href: '#experience', icon: 'briefcase' },
+        { label: 'Projects', href: '#projects', icon: 'grid' },
+      ],
+      trustedBy: [
+        { name: 'VERDANT', style: 'uppercase tracking-[0.06em] font-bold', logo: 'burst' },
+        { name: 'Kestrel', style: 'font-semibold tracking-tight', logo: 'radial' },
+        { name: 'Orbisdata', style: 'font-semibold tracking-tight', logo: 'orbit' },
+        { name: 'Northstar', style: 'font-bold italic tracking-tight', logo: 'spark' },
+      ],
+      about: {
+        paragraphs: [
+          'I am a systems-minded engineer who bridges the gap between product design and full-stack architecture. With over 8 years of experience shipping high-throughput web applications, I specialize in crafting intuitive digital products that solve real-world business challenges and deliver measurable impact.',
+          'Throughout my career, I have worked across the complete software lifecycle—turning ambiguous requirements into clean abstractions, partnering closely with designers and stakeholders, and maintaining high engineering standards from schema design to edge deployment while keeping the end user at the center.',
+        ],
+        signedName: 'Hydrojone',
+      },
+      achievements: [
+        { target: 127, prefix: '', suffix: '', decimals: 0, caption: 'Projects Completed' },
+        { target: 89, prefix: '', suffix: '', decimals: 0, caption: 'Satisfied Clients' },
+        { target: 4.2, prefix: '$', suffix: 'M+', decimals: 1, caption: 'Revenue Generated' },
+      ],
+      stacks: [
+        { name: 'React', icon: 'react' },
+        { name: 'TypeScript', icon: 'typescript' },
+        { name: 'JavaScript', icon: 'javascript' },
+        { name: 'Next.js', icon: 'nextjs' },
+        { name: 'Vue.js', icon: 'vue' },
+        { name: 'Node.js', icon: 'nodejs' },
+        { name: 'Tailwind CSS', icon: 'tailwind' },
+        { name: 'PostgreSQL', icon: 'postgres' },
+        { name: 'MongoDB', icon: 'mongodb' },
+        { name: 'Redis', icon: 'redis' },
+        { name: 'Docker', icon: 'docker' },
+        { name: 'GitHub', icon: 'github' },
+        { name: 'Git', icon: 'git' },
+        { name: 'GraphQL', icon: 'graphql' },
+        { name: 'Vercel', icon: 'vercel' },
+        { name: 'Figma', icon: 'figma' },
+      ],
+      experiences: [
+        {
+          period: '2025 - PRESENT',
+          role: 'Software Engineer at',
+          company: 'Vellum Studio',
+          companyLogo: 'vellum',
+          bullets: [
+            'Leading architecture and delivery of interactive web platforms for global SaaS teams using modern TypeScript and edge rendering.',
+            'Designing fault-tolerant API gateways and microservices infrastructure serving 2M+ monthly active users.',
+            'Establishing shared design-system primitives and automated visual regression pipelines across four product squads.',
+            'Introducing AI-assisted code review and profiling workflows that increased weekly release velocity by 38%.',
+          ],
+          techs: [
+            { name: 'React', icon: 'react' },
+            { name: 'Vue.js', icon: 'vue' },
+            { name: 'Next.js', icon: 'nextjs' },
+            { name: 'MongoDB', icon: 'mongodb' },
+            { name: 'PostgreSQL', icon: 'postgres' },
+            { name: 'Redis', icon: 'redis' },
+          ],
+        },
+        {
+          period: '2021 - 2024',
+          role: 'Senior Full-Stack Developer at',
+          company: 'Kestrel Cloud',
+          companyLogo: 'kestrel',
+          bullets: [
+            'Led end-to-end engineering of a multi-tenant observability platform supporting 50,000+ daily active teams.',
+            'Reduced median dashboard query latency by 44% through PostgreSQL indexing, query tuning, and Redis caching.',
+            'Mentored 4 mid-level engineers and authored internal architecture RFCs and testing standards.',
+          ],
+          techs: [
+            { name: 'React', icon: 'react' },
+            { name: 'Node.js', icon: 'nodejs' },
+            { name: 'PostgreSQL', icon: 'postgres' },
+            { name: 'Docker', icon: 'docker' },
+          ],
+        },
+        {
+          period: '2018 - 2021',
+          role: 'Software Engineer at',
+          company: 'Cinder Labs',
+          companyLogo: 'cinder',
+          bullets: [
+            'Built custom headless commerce and publishing storefronts for 30+ mid-market enterprise clients.',
+            'Partnered closely with brand designers to implement pixel-accurate, accessible component libraries.',
+            'Automated CI/CD build and rollback pipelines, cutting production deployment time by 60%.',
+          ],
+          techs: [
+            { name: 'Vue.js', icon: 'vue' },
+            { name: 'TypeScript', icon: 'typescript' },
+            { name: 'MongoDB', icon: 'mongodb' },
+          ],
+        },
+      ],
+      projectsHeader: {
+        viewAllLabel: 'View All Projects',
+        viewAllHref: '#projects',
+      },
+      projects: [
+        {
+          title: 'Pulseboard — Telemetry & Ops Console',
+          period: 'JAN 2025 - AUG 2025',
+          category: 'WEBSITE',
+          live: true,
+          href: '#projects',
+          description: 'A real-time workspace console for monitoring deployments and service health.',
+          preview: 'dashboard',
+        },
+        {
+          title: 'Cadence — Developer Release Hub',
+          period: 'MAR 2025 - APR 2025',
+          category: 'WEBSITE',
+          live: true,
+          href: '#projects',
+          description: 'A clean product launch page built for engineering teams and changelog workflows.',
+          preview: 'landing',
+        },
+        {
+          title: 'Lattice — AI Workflow Orchestrator',
+          period: 'FEB 2025 - APR 2025',
+          category: 'WEBSITE',
+          live: true,
+          href: '#projects',
+          description: 'A modern marketing site and sandbox showcasing automated pipeline tooling.',
+          preview: 'automation',
+        },
+        {
+          title: 'Ledgerly — Sprint Capacity Tracker',
+          period: 'JAN 2025 - MAR 2025',
+          category: 'WEBSITE',
+          live: true,
+          href: '#projects',
+          description: 'A minimal planner for tracking engineering milestones, velocity, and tasks.',
+          preview: 'table',
+        },
+      ],
+      testimonials: [
+        {
+          quote: 'The new ops console transformed how our engineers triage incidents. Everything feels fast, deliberate, and effortless to navigate.',
+          name: 'Nadia Kusuma',
+          role: 'Product Lead, Lattice',
+          initials: 'NK',
+          tone: '#1F2937',
+        },
+        {
+          quote: 'Hydrojone translated our product vision into a sharp launch experience that lifted qualified signups in the first week.',
+          name: 'Marcus Vance',
+          role: 'Co-Founder, Cadence',
+          initials: 'MV',
+          tone: '#1E293B',
+        },
+        {
+          quote: 'Rare blend of frontend craft and backend rigor. Latency dropped nearly in half while our UI became much easier to maintain.',
+          name: 'Elena Rostova',
+          role: 'CTO, Kestrel Cloud',
+          initials: 'ER',
+          tone: '#27272A',
+        },
+        {
+          quote: 'Every milestone landed ahead of schedule with thoughtful edge-case handling and zero surprises in production.',
+          name: 'Devon Brooks',
+          role: 'Design Director, Vellum Studio',
+          initials: 'DB',
+          tone: '#262626',
+        },
+        {
+          quote: 'Working with Hydrojone felt like adding a principal engineer and product designer in one—clear, calm, and decisive.',
+          name: 'Sora Takahashi',
+          role: 'Founder, Ledgerly',
+          initials: 'ST',
+          tone: '#2D2D32',
+        },
+      ],
+      socials: [
+        { label: 'LinkedIn', href: 'https://linkedin.com', icon: 'linkedin' },
+        { label: 'GitHub', href: 'https://github.com', icon: 'github' },
+        { label: 'Instagram', href: 'https://instagram.com', icon: 'instagram' },
+      ],
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0C0C0C;
+      color: #F5F5F5;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* High-contrast light CTA on dark canvas */
+    .btn-call {
+      background: linear-gradient(180deg, #FFFFFF 0%, #E5E5E5 100%);
+      border: 1px solid #FFFFFF;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 1px 3px rgba(0, 0, 0, 0.45);
+      color: #0A0A0A;
+      transition: transform 180ms ease, box-shadow 180ms ease, opacity 180ms ease;
+    }
+    .btn-call:hover {
+      transform: translateY(-1px);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 1), 0 6px 16px rgba(255, 255, 255, 0.12);
+    }
+    .btn-call:active {
+      transform: translateY(0);
+    }
+
+    /* Gentle fade-up on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 550ms cubic-bezier(0.22, 1, 0.36, 1), transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* Testimonials swipe container */
+    .carousel-viewport {
+      touch-action: pan-y;
+      user-select: none;
+    }
+  </style>
+</head>
+
+<body class="bg-canvas text-ink selection:bg-ink selection:text-canvas">
+  <!-- Centered column with subtle dark hairline framing rails -->
+  <div class="mx-auto min-h-screen w-full max-w-[660px] sm:border-x sm:border-hairline px-5 sm:px-8">
+
+    <!-- 1. HEADER -->
+    <header id="top" class="pt-5 pb-2">
+      <div class="relative flex items-center justify-between rounded-[10px] border border-[#242424] bg-surface/95 px-4 py-2.5">
+        <a href="#top" aria-label="Hydrojone home" class="inline-flex items-center text-ink transition-opacity hover:opacity-75">
+          <svg class="h-6 w-auto" viewBox="0 0 108 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M8 22.5C13.5 15 21 7.5 24 6C21.5 13 17.5 21.5 16 25C19 19 25.5 13 29 12C28 16.5 26 20 26.5 21.5C27.5 22.5 31 18.5 33.5 16C34 19 35.5 20.5 38 19.5C41 18.2 44.5 14 47 10.5C45 16 43 21 43 23.5C43 24.5 45.5 22 48.5 18.5C50 20.5 52.5 20.5 55 18C57 16 59 17.5 60 19C62.5 17.5 65.5 15.5 68 17C70.5 18.5 73 16 76 15.5" stroke="#F5F5F5" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12 16.5C22 14.5 34 11.5 49 8.5" stroke="#F5F5F5" stroke-width="1.35" stroke-linecap="round" />
+          </svg>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden sm:flex items-center gap-5" id="nav-links"></nav>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+          class="sm:hidden inline-flex h-7 w-7 items-center justify-center rounded-md text-muted transition-colors hover:text-ink"
+        >
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile dropdown nav -->
+      <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden sm:hidden mt-2 rounded-[10px] border border-[#242424] bg-surface px-4 py-3 space-y-2.5"></nav>
+    </header>
+
+    <main class="mt-14 sm:mt-16 space-y-20 sm:space-y-24">
+
+      <!-- 2. HERO -->
+      <section aria-labelledby="hero-heading" class="reveal is-visible">
+        <div class="inline-flex items-center gap-2 font-mono text-[10.5px] font-medium uppercase tracking-[0.06em] text-label">
+          <span class="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+          <span id="hero-availability"></span>
+        </div>
+
+        <h1 id="hero-heading" class="mt-3 text-[28px] sm:text-[32px] font-semibold tracking-[-0.025em] leading-[1.18] text-ink">
+          <span class="block">
+            Halo, I'm
+            <span class="inline-flex items-center justify-center align-middle mx-1 h-[30px] w-[30px] sm:h-[32px] sm:w-[32px] rounded-[8px] bg-[#22C55E] border border-[#4ADE80]/40 overflow-hidden -translate-y-[2px]" aria-hidden="true">
+              <!-- Inline stylized portrait avatar -->
+              <svg viewBox="0 0 36 36" class="h-full w-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="36" height="36" fill="#4ADE80" />
+                <circle cx="18" cy="34" r="11" fill="#171717" />
+                <path d="M14.5 23.5H21.5V27.5C21.5 28.8 19.9 29.5 18 29.5C16.1 29.5 14.5 28.8 14.5 27.5V23.5Z" fill="#E8B89A" />
+                <rect x="11.5" y="10" width="13" height="15" rx="6.5" fill="#F2C8AC" />
+                <path d="M11.2 15.5C11.2 10.2 14.3 7.5 18.3 7.5C22.4 7.5 24.8 10.3 24.8 14.8C23.2 12.7 20.6 12 18 12.2C15.1 12.4 13.1 13.6 11.2 15.5Z" fill="#1F1A17" />
+                <circle cx="15.3" cy="16.5" r="0.9" fill="#1F1A17" />
+                <circle cx="20.7" cy="16.5" r="0.9" fill="#1F1A17" />
+                <path d="M16 20C17.2 21 18.8 21 20 20" stroke="#A16247" stroke-width="1.1" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span id="hero-name"></span>
+          </span>
+          <span class="block" id="hero-role"></span>
+        </h1>
+
+        <p id="hero-tagline" class="mt-2.5 text-[13.5px] sm:text-[14px] leading-[1.6] text-muted"></p>
+
+        <div class="mt-6">
+          <a id="hero-cta" href="#" class="btn-call inline-flex h-[38px] sm:h-[40px] items-center justify-center rounded-[8px] px-[18px] text-[12.5px] font-medium"></a>
+        </div>
+      </section>
+
+      <!-- 3. TRUSTED BY -->
+      <section aria-labelledby="trusted-label" class="reveal">
+        <h2 id="trusted-label" class="font-mono text-[10.5px] font-medium uppercase tracking-[0.06em] text-label">
+          TRUSTED BY
+        </h2>
+        <div id="trusted-logos" class="mt-4 grid grid-cols-2 sm:grid-cols-4 items-center gap-y-4 gap-x-6"></div>
+      </section>
+
+      <!-- 4. ABOUT ME -->
+      <section id="about" aria-labelledby="about-label" class="reveal scroll-mt-10">
+        <div class="grid grid-cols-1 md:grid-cols-[140px_1fr] gap-4 md:gap-8">
+          <div>
+            <h2 id="about-label" class="font-mono text-[10.5px] font-medium uppercase tracking-[0.06em] text-label md:pt-1">
+              ABOUT ME
+            </h2>
+          </div>
+          <div>
+            <div id="about-paragraphs" class="space-y-4 text-[13.5px] sm:text-[14px] leading-[1.65] text-muted"></div>
+            <div class="mt-6">
+              <svg class="h-6 w-auto text-ink" viewBox="0 0 108 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M8 22.5C13.5 15 21 7.5 24 6C21.5 13 17.5 21.5 16 25C19 19 25.5 13 29 12C28 16.5 26 20 26.5 21.5C27.5 22.5 31 18.5 33.5 16C34 19 35.5 20.5 38 19.5C41 18.2 44.5 14 47 10.5C45 16 43 21 43 23.5C43 24.5 45.5 22 48.5 18.5C50 20.5 52.5 20.5 55 18C57 16 59 17.5 60 19C62.5 17.5 65.5 15.5 68 17C70.5 18.5 73 16 76 15.5" stroke="#F5F5F5" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M12 16.5C22 14.5 34 11.5 49 8.5" stroke="#F5F5F5" stroke-width="1.35" stroke-linecap="round" />
+              </svg>
+              <p id="about-signed-name" class="mt-1.5 text-[12px] text-muted"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. ACHIEVEMENT -->
+      <section id="achievement" aria-labelledby="achievement-label" class="reveal">
+        <div class="grid grid-cols-1 md:grid-cols-[140px_1fr] gap-4 md:gap-8">
+          <div>
+            <h2 id="achievement-label" class="font-mono text-[10.5px] font-medium uppercase tracking-[0.06em] text-label md:pt-0.5">
+              ACHIEVEMENT
+            </h2>
+          </div>
+          <div id="achievement-grid" class="grid grid-cols-3 gap-4 sm:gap-6"></div>
+        </div>
+      </section>
+
+      <!-- 6. STACKS -->
+      <section id="stacks" aria-labelledby="stacks-label" class="reveal">
+        <div class="grid grid-cols-1 md:grid-cols-[140px_1fr] gap-4 md:gap-8 items-start">
+          <div>
+            <h2 id="stacks-label" class="font-mono text-[10.5px] font-medium uppercase tracking-[0.06em] text-label md:pt-0.5">
+              STACKS
+            </h2>
+          </div>
+          <div id="stacks-row" class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-3 sm:gap-2"></div>
+        </div>
+      </section>
+
+      <!-- 7. EXPERIENCE -->
+      <section id="experience" aria-labelledby="experience-label" class="reveal scroll-mt-10">
+        <h2 id="experience-label" class="font-mono text-[10.5px] font-medium uppercase tracking-[0.06em] text-label">
+          EXPERIENCE
+        </h2>
+        <div id="experience-timeline" class="relative mt-6 ml-1 border-l border-hairline pl-6 sm:pl-7 space-y-10"></div>
+      </section>
+
+      <!-- 8. PROJECTS -->
+      <section id="projects" aria-labelledby="projects-label" class="reveal scroll-mt-10">
+        <div class="flex items-center justify-between">
+          <h2 id="projects-label" class="font-mono text-[10.5px] font-medium uppercase tracking-[0.06em] text-label">
+            PROJECTS
+          </h2>
+          <a id="projects-view-all" href="#projects" class="text-[11.5px] font-medium text-ink transition-opacity hover:opacity-65"></a>
+        </div>
+        <div id="projects-grid" class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-7"></div>
+      </section>
+
+      <!-- 9. TESTIMONIALS -->
+      <section id="testimonials" aria-labelledby="testimonials-label" class="reveal">
+        <h2 id="testimonials-label" class="font-mono text-[10.5px] font-medium uppercase tracking-[0.06em] text-label">
+          TESTIMONIALS
+        </h2>
+
+        <div id="testimonial-viewport" class="carousel-viewport mt-5 overflow-hidden" tabindex="0" aria-roledescription="carousel" aria-label="Client testimonials">
+          <div id="testimonial-track" class="flex gap-4 transition-transform duration-300 ease-out"></div>
+        </div>
+
+        <div id="testimonial-dots" class="mt-5 flex items-center justify-center gap-1.5" role="tablist" aria-label="Testimonial slides"></div>
+      </section>
+
+      <!-- 10. FOOTER -->
+      <footer class="reveal pt-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <p id="footer-note" class="max-w-[210px] text-[12px] leading-[1.55] text-muted"></p>
+          <a id="footer-email" href="#" class="text-[15.5px] sm:text-[17px] font-medium tracking-[-0.01em] text-ink transition-opacity hover:opacity-70"></a>
+        </div>
+
+        <div class="mt-8 flex items-center justify-between">
+          <div id="footer-socials" class="flex items-center gap-5"></div>
+          <button id="back-to-top" type="button" aria-label="Back to top" class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-hairline bg-surface text-muted transition-colors hover:border-ink hover:text-ink">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5" />
+              <path d="M5 12l7-7 7 7" />
+            </svg>
+          </button>
+        </div>
+
+        <p id="footer-copyright" class="mt-10 text-center text-[10.5px] text-[#5C5C5C]"></p>
+
+        <!-- Giant faded watermark -->
+        <div class="relative mt-5 h-[52px] sm:h-[74px] overflow-hidden select-none pointer-events-none" aria-hidden="true">
+          <p id="footer-watermark" class="text-center font-sans font-bold lowercase leading-[0.88] tracking-[-0.04em] text-[#1C1C1C] text-[78px] sm:text-[116px]"></p>
+          <div class="absolute inset-x-0 bottom-0 h-full bg-gradient-to-b from-transparent via-[#0C0C0C]/55 to-[#0C0C0C]"></div>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Application Script -->
+  <script>
+    (function () {
+      const ICONS = {
+        user: '<svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
+        briefcase: '<svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>',
+        grid: '<svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>',
+        website: '<svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 8h20"/><path d="M8 20h8"/></svg>',
+        linkedin: '<svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>',
+        github: '<svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>',
+        instagram: '<svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>',
+      };
+
+      const CLIENT_LOGOS = {
+        burst: '<svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.1 5.6L19.8 5l-2.6 5.7L22 12l-4.8 1.3 2.6 5.7-5.7-2.6L12 22l-2.1-5.6L4.2 19l2.6-5.7L2 12l4.8-1.3L4.2 5l5.7 2.6L12 2z"/></svg>',
+        radial: '<svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>',
+        orbit: '<svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-3a6 6 0 1 1-6-6V3z"/><circle cx="17.5" cy="6.5" r="2.5"/></svg>',
+        spark: '<svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 7.5l1.2 3.3 3.3 1.2-3.3 1.2-1.2 3.3-1.2-3.3-3.3-1.2 3.3-1.2L12 7.5z" fill="currentColor" stroke="none"/></svg>',
+      };
+
+      const COMPANY_BADGE_ICONS = {
+        vellum: '<svg class="h-3 w-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 17l6-10 4 6 6-8"/><path d="M4 20h16"/></svg>',
+        kestrel: '<svg class="h-3 w-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg>',
+        cinder: '<svg class="h-3 w-3 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5" opacity="0.5"/><rect x="4" y="13" width="7" height="7" rx="1.5" opacity="0.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>',
+      };
+
+      const TECH_ICONS = {
+        react: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg>',
+        typescript: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M6.5 11.5h5v1.6H9.9v6H8.1v-6H6.5v-1.6zm6.2 5.9c.5.4 1.3.7 2.1.7.9 0 1.4-.3 1.4-.9 0-.5-.4-.8-1.5-1.1-1.5-.5-2.3-1.2-2.3-2.4 0-1.4 1.1-2.4 2.9-2.4.9 0 1.7.2 2.2.5l-.5 1.5c-.4-.2-1-.4-1.7-.4-.8 0-1.2.3-1.2.8 0 .5.4.7 1.6 1.1 1.5.5 2.2 1.2 2.2 2.4 0 1.5-1.1 2.5-3.1 2.5-1 0-1.9-.3-2.4-.7l.3-1.6z" fill="#0C0C0C"/></svg>',
+        javascript: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M11 11.5v5.3c0 1.7-.9 2.6-2.4 2.6-.8 0-1.4-.2-1.9-.5l.6-1.4c.3.2.7.3 1.1.3.6 0 .9-.3.9-1.1v-5.2H11zm2 5.9c.5.4 1.2.6 1.9.6.8 0 1.2-.3 1.2-.8s-.4-.7-1.4-1.1c-1.4-.5-2.2-1.2-2.2-2.3 0-1.3 1-2.3 2.8-2.3.8 0 1.5.2 2 .5l-.5 1.4c-.4-.2-.9-.4-1.5-.4-.7 0-1.1.3-1.1.7 0 .5.4.7 1.4 1 1.5.5 2.2 1.2 2.2 2.4 0 1.4-1 2.4-2.9 2.4-.9 0-1.8-.3-2.3-.6l.4-1.5z" fill="#0C0C0C"/></svg>',
+        nextjs: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 6.8 17.3L9.4 7.5v9H7.8V6.2h1.9l9.7 12.1A10 10 0 0 0 12 2zm3.5 5.2h1.6v6.2l-1.6-2V7.2z"/></svg>',
+        vue: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 4h4.2L12 14l5.8-10H22L12 21 2 4zm4.8 0h3.3L12 7.5 13.9 4h3.3L12 13 6.8 4z"/></svg>',
+        nodejs: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"/><path d="M9.5 14.5c0 .9.9 1.5 2.5 1.5s2.5-.6 2.5-1.5c0-1-.8-1.3-2.5-1.6-1.7-.3-2.5-.7-2.5-1.6 0-.9.9-1.5 2.4-1.5 1.3 0 2.1.5 2.4 1.2" stroke-linecap="round"/></svg>',
+        tailwind: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 6c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C15.6 7.2 14.5 6 12 6zM7 12c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C10.6 13.2 9.5 12 7 12z"/></svg>',
+        postgres: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.66 3.13 3 7 3s7-1.34 7-3V6"/><path d="M5 12v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6"/></svg>',
+        mongodb: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c.6 1.5 5 5.4 5 10.6 0 4-2.5 6.8-4.4 7.8v2.1h-1.2v-2.1C9.5 19.4 7 16.6 7 12.6 7 7.4 11.4 3.5 12 2zm0 4.5v12.2c1.5-.9 3.1-3.1 3.1-6.1 0-3.1-2-5.1-3.1-6.1z"/></svg>',
+        redis: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l9 4-9 4-9-4 9-4zm0 10.2l7.4-3.3 1.6.7-9 4-9-4 1.6-.7L12 13.2zm0 4l7.4-3.3 1.6.7-9 4-9-4 1.6-.7L12 17.2z"/></svg>',
+        docker: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 6h2.5v2.5H13V6zm-3.2 0h2.5v2.5H9.8V6zM6.6 9.2h2.5v2.5H6.6V9.2zm3.2 0h2.5v2.5H9.8V9.2zm3.2 0h2.5v2.5H13V9.2zm3.2 0h2.5v2.5h-2.5V9.2zM21.5 12.2c-.6-.4-1.9-.5-2.9-.3-.1-.9-.7-1.7-1.5-2.2l-.3-.2-.2.3c-.4.7-.5 1.7-.1 2.4-.6.3-1.5.4-2.3.4H2.3l-.1.5c-.2 1.7.3 3.4 1.4 4.7 1.3 1.4 3.2 2.2 5.7 2.2 4.9 0 8.9-2.2 10.8-6.2.8 0 2.3 0 3.1-1.3l.1-.3-.8-.5z"/></svg>',
+        github: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>',
+        git: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="8" r="2.2"/><circle cx="6" cy="18" r="2.2"/><path d="M6 8.2v7.6M8.2 6h4.5c2.2 0 3.3.9 3.3 2"/></svg>',
+        graphql: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><polygon points="12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5 12 3"/><polygon points="12 3 20 16.5 4 16.5 12 3"/><circle cx="12" cy="3" r="1.3" fill="currentColor"/><circle cx="20" cy="7.5" r="1.3" fill="currentColor"/><circle cx="20" cy="16.5" r="1.3" fill="currentColor"/><circle cx="12" cy="21" r="1.3" fill="currentColor"/><circle cx="4" cy="16.5" r="1.3" fill="currentColor"/><circle cx="4" cy="7.5" r="1.3" fill="currentColor"/></svg>',
+        vercel: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L22 20H2L12 3z"/></svg>',
+        figma: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M9 3h3v6H9a3 3 0 0 1 0-6z"/><path d="M12 3h3a3 3 0 0 1 0 6h-3V3z"/><path d="M9 9h3v6H9a3 3 0 0 1 0-6z"/><circle cx="15" cy="12" r="3"/><path d="M9 15h3v3a3 3 0 1 1-3-3z"/></svg>',
+      };
+
+      const PROJECT_PREVIEWS = {
+        dashboard: `
+          <svg viewBox="0 0 320 200" class="h-full w-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="320" height="200" fill="#121214"/>
+            <rect x="14" y="14" width="292" height="172" rx="8" fill="#18181B" stroke="#27272A"/>
+            <rect x="14" y="14" width="58" height="172" rx="8" fill="#141417"/>
+            <line x1="72" y1="14" x2="72" y2="186" stroke="#27272A"/>
+            <rect x="24" y="28" width="38" height="6" rx="3" fill="#F4F4F5"/>
+            <rect x="24" y="46" width="34" height="4" rx="2" fill="#52525B"/>
+            <rect x="24" y="58" width="28" height="4" rx="2" fill="#3F3F46"/>
+            <rect x="24" y="70" width="36" height="4" rx="2" fill="#3F3F46"/>
+            <rect x="86" y="26" width="90" height="8" rx="3" fill="#F4F4F5"/>
+            <rect x="248" y="25" width="44" height="10" rx="5" fill="#F4F4F5"/>
+            <rect x="86" y="46" width="64" height="46" rx="5" fill="#1F1F23" stroke="#2E2E34"/>
+            <rect x="158" y="46" width="64" height="46" rx="5" fill="#1F1F23" stroke="#2E2E34"/>
+            <rect x="230" y="46" width="62" height="46" rx="5" fill="#F4F4F5"/>
+            <rect x="94" y="56" width="24" height="5" rx="2.5" fill="#71717A"/>
+            <rect x="94" y="68" width="40" height="10" rx="3" fill="#F4F4F5"/>
+            <rect x="166" y="56" width="24" height="5" rx="2.5" fill="#71717A"/>
+            <rect x="166" y="68" width="36" height="10" rx="3" fill="#22C55E"/>
+            <rect x="238" y="56" width="24" height="5" rx="2.5" fill="#52525B"/>
+            <rect x="238" y="68" width="38" height="10" rx="3" fill="#09090B"/>
+            <rect x="86" y="102" width="136" height="72" rx="5" fill="#141417" stroke="#27272A"/>
+            <path d="M96 156 L118 142 L138 148 L162 122 L184 130 L210 112" fill="none" stroke="#F4F4F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="230" y="102" width="62" height="72" rx="5" fill="#1F1F23" stroke="#2E2E34"/>
+            <rect x="238" y="114" width="46" height="6" rx="2" fill="#52525B"/>
+            <rect x="238" y="128" width="46" height="6" rx="2" fill="#3F3F46"/>
+            <rect x="238" y="142" width="46" height="6" rx="2" fill="#3F3F46"/>
+            <rect x="238" y="156" width="32" height="6" rx="2" fill="#3F3F46"/>
+          </svg>
+        `,
+        landing: `
+          <svg viewBox="0 0 320 200" class="h-full w-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="320" height="200" fill="#111113"/>
+            <rect x="18" y="14" width="284" height="172" rx="8" fill="#18181B" stroke="#27272A"/>
+            <circle cx="34" cy="28" r="4" fill="#F4F4F5"/>
+            <rect x="120" y="26" width="22" height="4" rx="2" fill="#71717A"/>
+            <rect x="150" y="26" width="22" height="4" rx="2" fill="#71717A"/>
+            <rect x="180" y="26" width="22" height="4" rx="2" fill="#71717A"/>
+            <rect x="252" y="23" width="36" height="10" rx="5" fill="#F4F4F5"/>
+            <rect x="86" y="48" width="148" height="10" rx="3" fill="#F4F4F5"/>
+            <rect x="108" y="64" width="104" height="10" rx="3" fill="#818CF8"/>
+            <rect x="94" y="82" width="132" height="5" rx="2.5" fill="#71717A"/>
+            <rect x="132" y="96" width="56" height="14" rx="7" fill="#F4F4F5"/>
+            <rect x="44" y="122" width="232" height="56" rx="6" fill="#141417" stroke="#27272A"/>
+            <rect x="56" y="132" width="64" height="36" rx="4" fill="#1F1F23" stroke="#2E2E34"/>
+            <rect x="128" y="132" width="64" height="36" rx="4" fill="#1F1F23" stroke="#2E2E34"/>
+            <rect x="200" y="132" width="64" height="36" rx="4" fill="#1F1F23" stroke="#2E2E34"/>
+          </svg>
+        `,
+        automation: `
+          <svg viewBox="0 0 320 200" class="h-full w-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="320" height="200" fill="#0B1324"/>
+            <defs>
+              <radialGradient id="glow" cx="50%" cy="35%" r="60%">
+                <stop offset="0%" stop-color="#0284C7" stop-opacity="0.45"/>
+                <stop offset="100%" stop-color="#0B1324" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="320" height="200" fill="url(#glow)"/>
+            <rect x="28" y="24" width="48" height="6" rx="3" fill="#38BDF8"/>
+            <rect x="244" y="22" width="48" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.16"/>
+            <rect x="54" y="54" width="212" height="11" rx="3" fill="#FFFFFF"/>
+            <rect x="78" y="72" width="164" height="11" rx="3" fill="#7DD3FC"/>
+            <rect x="96" y="92" width="128" height="5" rx="2.5" fill="#94A3B8"/>
+            <rect x="126" y="108" width="68" height="16" rx="8" fill="#0EA5E9"/>
+            <rect x="34" y="138" width="252" height="46" rx="6" fill="#111C33" stroke="#1E293B"/>
+            <circle cx="56" cy="161" r="8" fill="#0EA5E9" fill-opacity="0.25" stroke="#38BDF8"/>
+            <line x1="68" y1="161" x2="112" y2="161" stroke="#334155" stroke-width="1.5"/>
+            <rect x="116" y="151" width="88" height="20" rx="4" fill="#1E293B"/>
+            <line x1="208" y1="161" x2="252" y2="161" stroke="#334155" stroke-width="1.5"/>
+            <circle cx="264" cy="161" r="8" fill="#22C55E" fill-opacity="0.25" stroke="#4ADE80"/>
+          </svg>
+        `,
+        table: `
+          <svg viewBox="0 0 320 200" class="h-full w-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="320" height="200" fill="#121214"/>
+            <rect x="16" y="14" width="288" height="172" rx="8" fill="#18181B" stroke="#27272A"/>
+            <rect x="30" y="28" width="80" height="8" rx="3" fill="#F4F4F5"/>
+            <rect x="236" y="26" width="54" height="12" rx="4" fill="#F4F4F5"/>
+            <rect x="30" y="48" width="260" height="18" rx="4" fill="#1F1F23"/>
+            <rect x="38" y="55" width="42" height="4" rx="2" fill="#71717A"/>
+            <rect x="122" y="55" width="38" height="4" rx="2" fill="#71717A"/>
+            <rect x="196" y="55" width="32" height="4" rx="2" fill="#71717A"/>
+            <rect x="252" y="55" width="28" height="4" rx="2" fill="#71717A"/>
+            <g fill="#3F3F46">
+              <rect x="38" y="80" width="66" height="5" rx="2.5" fill="#E4E4E7"/>
+              <rect x="122" y="80" width="48" height="5" rx="2.5"/>
+              <rect x="196" y="78" width="30" height="9" rx="4.5" fill="#14532D"/>
+              <rect x="252" y="80" width="24" height="5" rx="2.5"/>
+              <line x1="30" y1="96" x2="290" y2="96" stroke="#27272A"/>
+              <rect x="38" y="108" width="74" height="5" rx="2.5" fill="#E4E4E7"/>
+              <rect x="122" y="108" width="42" height="5" rx="2.5"/>
+              <rect x="196" y="106" width="30" height="9" rx="4.5" fill="#27272A"/>
+              <rect x="252" y="108" width="20" height="5" rx="2.5"/>
+              <line x1="30" y1="124" x2="290" y2="124" stroke="#27272A"/>
+              <rect x="38" y="136" width="58" height="5" rx="2.5" fill="#E4E4E7"/>
+              <rect x="122" y="136" width="52" height="5" rx="2.5"/>
+              <rect x="196" y="134" width="30" height="9" rx="4.5" fill="#14532D"/>
+              <rect x="252" y="136" width="26" height="5" rx="2.5"/>
+              <line x1="30" y1="152" x2="290" y2="152" stroke="#27272A"/>
+              <rect x="38" y="164" width="68" height="5" rx="2.5" fill="#E4E4E7"/>
+              <rect x="122" y="164" width="36" height="5" rx="2.5"/>
+              <rect x="196" y="162" width="30" height="9" rx="4.5" fill="#27272A"/>
+              <rect x="252" y="164" width="22" height="5" rx="2.5"/>
+            </g>
+          </svg>
+        `,
+      };
+
+      const d = PORTFOLIO_DATA;
+
+      // Render Header Nav (Desktop & Mobile)
+      const navMarkup = d.nav
+        .map(
+          (item) => `
+          <a href="${item.href}" class="inline-flex items-center gap-1.5 text-[12.5px] sm:text-[13px] text-muted transition-colors hover:text-ink">
+            ${ICONS[item.icon] || ''}
+            <span>${item.label}</span>
+          </a>`
+        )
+        .join('');
+      document.getElementById('nav-links').innerHTML = navMarkup;
+
+      const mobileNavEl = document.getElementById('mobile-nav');
+      mobileNavEl.innerHTML = d.nav
+        .map(
+          (item) => `
+          <a href="${item.href}" class="flex items-center gap-2 text-[13px] text-muted transition-colors hover:text-ink">
+            ${ICONS[item.icon] || ''}
+            <span>${item.label}</span>
+          </a>`
+        )
+        .join('');
+
+      const menuToggleBtn = document.getElementById('menu-toggle');
+      menuToggleBtn.addEventListener('click', () => {
+        const expanded = menuToggleBtn.getAttribute('aria-expanded') === 'true';
+        menuToggleBtn.setAttribute('aria-expanded', String(!expanded));
+        mobileNavEl.classList.toggle('hidden');
+      });
+      mobileNavEl.addEventListener('click', (e) => {
+        if (e.target.closest('a')) {
+          mobileNavEl.classList.add('hidden');
+          menuToggleBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Render Hero
+      document.getElementById('hero-availability').textContent = d.brand.availability;
+      document.getElementById('hero-name').textContent = d.brand.name;
+      document.getElementById('hero-role').textContent = d.brand.role;
+      document.getElementById('hero-tagline').textContent = d.brand.tagline;
+      const ctaEl = document.getElementById('hero-cta');
+      ctaEl.textContent = d.brand.ctaLabel;
+      ctaEl.href = d.brand.ctaHref;
+
+      // Render Trusted By
+      document.getElementById('trusted-logos').innerHTML = d.trustedBy
+        .map(
+          (client) => `
+          <div class="inline-flex items-center gap-2 text-ink">
+            ${CLIENT_LOGOS[client.logo] || ''}
+            <span class="text-[15px] sm:text-[16px] leading-none ${client.style}">${client.name}</span>
+          </div>`
+        )
+        .join('');
+
+      // Render About Me
+      document.getElementById('about-paragraphs').innerHTML = d.about.paragraphs
+        .map((p) => `<p>${p}</p>`)
+        .join('');
+      document.getElementById('about-signed-name').textContent = d.about.signedName;
+
+      // Render Achievements
+      document.getElementById('achievement-grid').innerHTML = d.achievements
+        .map(
+          (stat, idx) => `
+          <div>
+            <div
+              class="stat-value font-mono text-[14px] font-semibold text-ink tabular-nums"
+              data-index="${idx}"
+              data-target="${stat.target}"
+              data-prefix="${stat.prefix}"
+              data-suffix="${stat.suffix}"
+              data-decimals="${stat.decimals}"
+            >${stat.prefix}0${stat.suffix}</div>
+            <p class="mt-1 text-[11.5px] leading-[1.4] text-muted">${stat.caption}</p>
+          </div>`
+        )
+        .join('');
+
+      // Render Stacks
+      document.getElementById('stacks-row').innerHTML = d.stacks
+        .map(
+          (tech) => `
+          <span title="${tech.name}" aria-label="${tech.name}" class="inline-flex h-4 w-4 items-center justify-center text-ink transition-opacity hover:opacity-65">
+            ${TECH_ICONS[tech.icon] || ''}
+          </span>`
+        )
+        .join('');
+
+      // Render Experience Timeline
+      document.getElementById('experience-timeline').innerHTML = d.experiences
+        .map(
+          (exp) => `
+          <article class="relative">
+            <span class="absolute -left-[29px] sm:-left-[33px] top-[5px] h-2 w-2 rounded-full border-[1.5px] border-[#525252] bg-canvas" aria-hidden="true"></span>
+            <p class="font-mono text-[10.5px] font-medium uppercase tracking-[0.04em] text-label">${exp.period}</p>
+            <div class="mt-1.5 flex flex-wrap items-center gap-1.5 text-[13px] font-semibold text-ink">
+              <span>${exp.role}</span>
+              <span class="inline-flex items-center gap-1.5 rounded-md border border-[#262626] bg-surface px-2 py-0.5 text-[11.5px] font-medium text-ink">
+                ${COMPANY_BADGE_ICONS[exp.companyLogo] || ''}
+                <span>${exp.company}</span>
+              </span>
+            </div>
+            <ul class="mt-2.5 space-y-1.5 text-[12.5px] leading-[1.55] text-muted">
+              ${exp.bullets
+                .map(
+                  (bullet) => `
+                <li class="flex items-start gap-2">
+                  <span class="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-muted/60" aria-hidden="true"></span>
+                  <span>${bullet}</span>
+                </li>`
+                )
+                .join('')}
+            </ul>
+            <div class="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
+              ${exp.techs
+                .map(
+                  (tech) => `
+                <span class="inline-flex items-center gap-1.5 rounded-md border border-hairline bg-surface px-2 py-0.5 text-[11px] font-medium text-muted">
+                  <span class="inline-flex h-3 w-3 items-center justify-center text-ink">${TECH_ICONS[tech.icon] || ''}</span>
+                  <span>${tech.name}</span>
+                </span>`
+                )
+                .join('')}
+            </div>
+          </article>`
+        )
+        .join('');
+
+      // Render Projects
+      const viewAllEl = document.getElementById('projects-view-all');
+      viewAllEl.textContent = d.projectsHeader.viewAllLabel;
+      viewAllEl.href = d.projectsHeader.viewAllHref;
+
+      document.getElementById('projects-grid').innerHTML = d.projects
+        .map(
+          (proj) => `
+          <a href="${proj.href}" class="group block">
+            <div class="relative aspect-[16/10] w-full overflow-hidden rounded-[8px] border border-[#262626] bg-surface">
+              <div class="h-full w-full transition-transform duration-300 ease-out group-hover:scale-[1.03]">
+                ${PROJECT_PREVIEWS[proj.preview] || ''}
+              </div>
+              ${
+                proj.live
+                  ? `<span class="absolute left-2.5 top-2.5 inline-flex items-center gap-1.5 rounded-full border border-[#2E2E2E] bg-surface/90 backdrop-blur-sm px-2 py-0.5 text-[10px] font-medium text-ink">
+                      <span class="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+                      Live
+                    </span>`
+                  : ''
+              }
+            </div>
+            <div class="mt-2.5 flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.04em] text-label">
+              <span>${proj.period}</span>
+              <span class="inline-flex items-center gap-1">
+                ${ICONS.website}
+                <span>${proj.category}</span>
+              </span>
+            </div>
+            <h3 class="mt-1.5 text-[13px] font-semibold leading-snug text-ink transition-opacity group-hover:opacity-75">${proj.title}</h3>
+            <p class="mt-1 text-[12px] leading-[1.45] text-muted line-clamp-2">${proj.description}</p>
+          </a>`
+        )
+        .join('');
+
+      // Render Testimonials Carousel
+      const trackEl = document.getElementById('testimonial-track');
+      const dotsEl = document.getElementById('testimonial-dots');
+      const viewportEl = document.getElementById('testimonial-viewport');
+
+      trackEl.innerHTML = d.testimonials
+        .map(
+          (item) => `
+          <article class="testimonial-card shrink-0 w-full sm:w-[calc(50%-8px)] rounded-[8px] border border-[#242424] bg-surface p-4 flex flex-col justify-between min-h-[154px]">
+            <p class="text-[12px] leading-[1.6] text-muted">${item.quote}</p>
+            <div class="mt-4 flex items-center gap-2.5">
+              <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#2E2E2E] text-[10px] font-semibold text-white" style="background-color: ${item.tone}" aria-hidden="true">
+                ${item.initials}
+              </span>
+              <div class="min-w-0">
+                <p class="truncate text-[12px] font-semibold leading-tight text-ink">${item.name}</p>
+                <p class="mt-0.5 truncate text-[10.5px] leading-tight text-label">${item.role}</p>
+              </div>
+            </div>
+          </article>`
+        )
+        .join('');
+
+      let currentIndex = 0;
+
+      function getPerView() {
+        return window.innerWidth >= 640 ? 2 : 1;
+      }
+
+      function getMaxIndex() {
+        return Math.max(0, d.testimonials.length - getPerView());
+      }
+
+      function renderDots() {
+        const totalPositions = getMaxIndex() + 1;
+        dotsEl.innerHTML = Array.from({ length: totalPositions })
+          .map((_, idx) => {
+            const active = idx === currentIndex;
+            return `<button
+              type="button"
+              role="tab"
+              aria-selected="${active}"
+              aria-label="Show testimonial ${idx + 1}"
+              data-slide="${idx}"
+              class="h-1.5 rounded-full transition-all duration-200 ${active ? 'w-5 bg-ink' : 'w-1.5 bg-[#333333] hover:bg-[#525252]'}"
+            ></button>`;
+          })
+          .join('');
+      }
+
+      function updateCarousel(animate = true) {
+        const maxIdx = getMaxIndex();
+        currentIndex = Math.max(0, Math.min(currentIndex, maxIdx));
+        const firstCard = trackEl.querySelector('.testimonial-card');
+        if (!firstCard) return;
+        const step = firstCard.getBoundingClientRect().width + 16;
+        trackEl.style.transitionDuration = animate ? '300ms' : '0ms';
+        trackEl.style.transform = `translate3d(${-currentIndex * step}px, 0, 0)`;
+        renderDots();
+      }
+
+      dotsEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-slide]');
+        if (!btn) return;
+        currentIndex = Number(btn.dataset.slide);
+        updateCarousel(true);
+      });
+
+      viewportEl.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') {
+          currentIndex = Math.min(getMaxIndex(), currentIndex + 1);
+          updateCarousel(true);
+        } else if (e.key === 'ArrowLeft') {
+          currentIndex = Math.max(0, currentIndex - 1);
+          updateCarousel(true);
+        }
+      });
+
+      // Swipe / Drag support
+      let pointerStartX = null;
+      let pointerDeltaX = 0;
+
+      viewportEl.addEventListener('pointerdown', (e) => {
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
+        pointerStartX = e.clientX;
+        pointerDeltaX = 0;
+        viewportEl.setPointerCapture(e.pointerId);
+      });
+
+      viewportEl.addEventListener('pointermove', (e) => {
+        if (pointerStartX === null) return;
+        pointerDeltaX = e.clientX - pointerStartX;
+      });
+
+      function endPointerDrag(e) {
+        if (pointerStartX === null) return;
+        if (Math.abs(pointerDeltaX) > 36) {
+          currentIndex += pointerDeltaX < 0 ? 1 : -1;
+        }
+        pointerStartX = null;
+        pointerDeltaX = 0;
+        updateCarousel(true);
+        if (viewportEl.hasPointerCapture(e.pointerId)) {
+          viewportEl.releasePointerCapture(e.pointerId);
+        }
+      }
+
+      viewportEl.addEventListener('pointerup', endPointerDrag);
+      viewportEl.addEventListener('pointercancel', endPointerDrag);
+      window.addEventListener('resize', () => updateCarousel(false));
+      updateCarousel(false);
+
+      // Render Footer
+      document.getElementById('footer-note').textContent = d.brand.footerNote;
+      const emailEl = document.getElementById('footer-email');
+      emailEl.textContent = d.brand.email;
+      emailEl.href = `mailto:${d.brand.email}`;
+
+      document.getElementById('footer-socials').innerHTML = d.socials
+        .map(
+          (social) => `
+          <a href="${social.href}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-[12px] text-muted transition-colors hover:text-ink">
+            ${ICONS[social.icon] || ''}
+            <span>${social.label}</span>
+          </a>`
+        )
+        .join('');
+
+      document.getElementById('footer-copyright').textContent = d.brand.copyright;
+      document.getElementById('footer-watermark').textContent = d.brand.watermark;
+
+      // Back to top button
+      document.getElementById('back-to-top').addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Achievement Count-Up Animation on Scroll
+      let statsAnimated = false;
+      function animateStats() {
+        if (statsAnimated) return;
+        statsAnimated = true;
+        const statEls = document.querySelectorAll('.stat-value');
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        statEls.forEach((el) => {
+          const target = parseFloat(el.dataset.target);
+          const prefix = el.dataset.prefix || '';
+          const suffix = el.dataset.suffix || '';
+          const decimals = parseInt(el.dataset.decimals || '0', 10);
+
+          if (reduced) {
+            el.textContent = `${prefix}${target.toFixed(decimals)}${suffix}`;
+            return;
+          }
+
+          const duration = 900;
+          const start = performance.now();
+
+          function tick(now) {
+            const progress = Math.min(1, (now - start) / duration);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const current = target * eased;
+            el.textContent = `${prefix}${current.toFixed(decimals)}${suffix}`;
+            if (progress < 1) {
+              requestAnimationFrame(tick);
+            } else {
+              el.textContent = `${prefix}${target.toFixed(decimals)}${suffix}`;
+            }
+          }
+          requestAnimationFrame(tick);
+        });
+      }
+
+      // Section Fade-Up & Achievement Observer
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            if (entry.target.id === 'achievement') {
+              animateStats();
+            }
+            observer.unobserve(entry.target);
+          });
+        },
+        { threshold: 0.14 }
+      );
+
+      document.querySelectorAll('.reveal').forEach((el) => {
+        if (!el.classList.contains('is-visible')) {
+          observer.observe(el);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
